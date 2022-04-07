@@ -9,7 +9,8 @@ This graph will give you a rough estimate of how long will it take for an unprot
 You can customize several aspects of the mod and easily add in your uniforms.
 ### Editing gas types
 Gas parameters can be edited at any time by changing the following:
-`gasSarin` `gasTear` and `gasVX`you can do this at any time by overwriting them with your personal values.
+`gasSarin` `gasTear` and `gasVX`
+you can do this at any time by overwriting them with your personal values.
 By default the gas values are:
 * gasSarin = [150, 800, 2, 60, true,0, 2];
 * gasTear = [10, 60, 4, 10, true, 1, 1];
@@ -32,6 +33,7 @@ The gas ID is 0 for lethal gas, and 1 for tear gas.
 By default, the mod adds in 3 gas masks and utilizes Contact assets predominantly, though you can add in your uniforms anytime by adding their class name to:
 * CBRN_uniformArray 
 * CBRN_maskArray
+
 If this is done in the `init.sqf` file then they will be recognized, else you have to call the `setupUniforms` functions:
 * `call CBRN_fnc_setupUniforms;`
 
