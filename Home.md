@@ -35,7 +35,7 @@ By default, the mod adds in 3 gas masks and utilizes Contact assets predominantl
 * CBRN_maskArray
 
 If this is done in the `init.sqf` file then they will be recognized, else you have to call the `setupUniforms` functions:
-* `call CBRN_fnc_setupUniforms;`
+* `[CBRN_uniformArray,CBRN_maskArray] call CBRN_fnc_setupUniforms;`
 
 Example: We want to add "myUniform" and "myGoggles" to the recognized uniforms, we can do this by writing (in the init file):
 
