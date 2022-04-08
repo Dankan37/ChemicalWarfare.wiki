@@ -12,9 +12,9 @@ Gas parameters can be edited at any time by changing the following:
 `gasSarin` `gasTear` and `gasVX`
 you can do this at any time by overwriting them with your personal values.
 By default the gas values are:
-* gasSarin = [150, 800, 2, 60, true,0, 2];
+* gasSarin = [150, 1800, 2, 60, true,0, 2];
 * gasTear = [10, 60, 4, 10, true, 1, 1];
-* gasVX = [150, 1200, 1, 90, false, 0, 2];
+* gasVX = [150, 1800, 1, 90, false, 0, 2];
 
 The values in the array represent in order:
 1. Maximum radius
