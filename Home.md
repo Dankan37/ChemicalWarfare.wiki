@@ -39,10 +39,19 @@ If this is done in the `init.sqf` file then they will be recognized, else you ha
 
 Example: We want to add "myUniform" and "myGoggles" to the recognized uniforms, we can do this by writing (in the init file):
 
+In the init.sqf file:
 CBRN_uniformArray = ["myUniform"];
+
 CBRN_maskArray = ["myGoggles"];
 
+
 They will now be integrated in the recognized protective gear.
+
+Else if you want it to add stuff on the fly use:
+
+[["uniform1","uniform2"],["mask1","mask2"]] call CBRN_fnc_setupUniforms;
+
+This will add 2 uniforms and 2 masks to the protected equipment list
 
 ***
 
