@@ -49,7 +49,7 @@ They will now be integrated in the recognized protective gear.
 
 Else if you want it to add stuff on the fly use:
 
-[["uniform1","uniform2"],["mask1","mask2"]] call CBRN_fnc_setupUniforms;
+`[["uniform1","uniform2"],["mask1","mask2"]] call CBRN_fnc_setupUniforms;`
 
 This will add 2 uniforms and 2 masks to the protected equipment list
 
